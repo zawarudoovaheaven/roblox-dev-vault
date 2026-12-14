@@ -1,0 +1,33 @@
+{
+  "collapse-filter": false,
+  "search": "-path:_meta",
+  "showTags": false,
+  "showAttachments": false,
+  "hideUnresolved": false,
+  "showOrphans": true,
+  "collapse-color-groups": false,
+  "colorGroups": [
+    { "query": "path:00_MOC", "color": { "a": 1, "rgb": 16777215 } },
+    { "query": "path:01_LUAU", "color": { "a": 1, "rgb": 4031487 } },
+    { "query": "path:02_ENGINE", "color": { "a": 1, "rgb": 3066993 } },
+    { "query": "path:03_NETWORKING", "color": { "a": 1, "rgb": 15158332 } },
+    { "query": "path:04_UI", "color": { "a": 1, "rgb": 15844367 } },
+    { "query": "path:05_FRAMEWORKS", "color": { "a": 1, "rgb": 10181046 } },
+    { "query": "path:06_GAME", "color": { "a": 1, "rgb": 15105570 } },
+    { "query": "path:07_PERFORMANCE", "color": { "a": 1, "rgb": 1752220 } },
+    { "query": "path:08_MONETIZATION", "color": { "a": 1, "rgb": 16766720 } },
+    { "query": "path:09_RESOURCE", "color": { "a": 1, "rgb": 9807270 } }
+  ],
+  "collapse-display": false,
+  "showArrow": false,
+  "textFadeMultiplier": -0.6,
+  "nodeSizeMultiplier": 1.1,
+  "lineSizeMultiplier": 0.6,
+  "collapse-forces": false,
+  "centerStrength": 0.45,
+  "repelStrength": 12,
+  "linkStrength": 1,
+  "linkDistance": 220,
+  "scale": 0.35,
+  "close": false
+}

@@ -1,0 +1,212 @@
+folder	title	type	scope
+00_MOC	Roblox_Dev_Home	architecture	Hub of hubs: links every MOC, learning path, glossary
+00_MOC	MOC_Luau_Core	architecture	Map of Luau language, types, VM, compiler, GC
+00_MOC	MOC_Engine_DataModel	architecture	Map of DataModel, services, scheduler, replication, physics, rendering
+00_MOC	MOC_Networking_Security	architecture	Map of remotes, serialization, bandwidth, anti-cheat, validation
+00_MOC	MOC_UI_UX	architecture	Map of GUI objects, declarative UI libraries, input, HUD design
+00_MOC	MOC_Frameworks_Toolchain	architecture	Map of Rojo/Wally toolchain, frameworks, libraries, CI/CD, Open Cloud
+00_MOC	MOC_Game_Systems	architecture	Map of data persistence, combat, AI, procedural generation, gameplay systems
+00_MOC	MOC_Performance	architecture	Map of profiling, Parallel Luau, streaming, memory, render/physics cost
+00_MOC	MOC_Monetization_Compliance	architecture	Map of products, passes, ads, analytics, policy and privacy compliance
+00_MOC	MOC_Resource_Hub	architecture	Map of community modules, quirks, deprecations, RFCs, learning resources
+00_MOC	Learning_Path_Beginner_to_Senior	architecture	Ordered study route through the vault in 5 stages
+00_MOC	Glossary	concept	Short definitions of ~60 Roblox/Luau terms, each linked to its note
+01_LUAU_CORE_&_COMPILER	Luau_Language_Overview	concept	Luau vs Lua 5.1: additions, removals, sandboxing, design goals
+01_LUAU_CORE_&_COMPILER	Luau_Type_System	concept	Gradual structural typing, type annotations, exported types, any/unknown/never
+01_LUAU_CORE_&_COMPILER	Type_Checking_Modes	concept	--!strict / --!nonstrict / --!nocheck, new type solver, when to use each
+01_LUAU_CORE_&_COMPILER	Generics_and_Type_Functions	concept	Generic functions/types, type packs, user-defined type functions
+01_LUAU_CORE_&_COMPILER	Type_Refinement	concept	typeof/type guards, nil refinement, discriminated unions, assertions (::)
+01_LUAU_CORE_&_COMPILER	Luau_Bytecode_and_VM	concept	Register VM, bytecode format, instruction dispatch, fastcalls, inline caching
+01_LUAU_CORE_&_COMPILER	Luau_Compiler_Optimizations	concept	Optimization levels, constant folding, inlining, loop unrolling, upvalue capture
+01_LUAU_CORE_&_COMPILER	Native_Code_Generation	concept	--!native and @native, when native codegen helps, type annotations and limits
+01_LUAU_CORE_&_COMPILER	Garbage_Collection	concept	Incremental mark-sweep GC, pacing, write barriers, what keeps objects alive
+01_LUAU_CORE_&_COMPILER	Weak_Tables	concept	__mode k/v/kv, caches, ephemerons behavior, pitfalls with Instances
+01_LUAU_CORE_&_COMPILER	Metatables	concept	setmetatable/getmetatable, __metatable lock, metatable lookup chain
+01_LUAU_CORE_&_COMPILER	Metamethods	api	__index, __newindex, __call, __eq, __lt, __len, __iter, __tostring etc.
+01_LUAU_CORE_&_COMPILER	OOP_with_Metatables	code-pattern	Class pattern, inheritance, typed classes, composition over inheritance
+01_LUAU_CORE_&_COMPILER	Closures_and_Upvalues	concept	Upvalue capture, closure cost, cached closures, functional patterns
+01_LUAU_CORE_&_COMPILER	Coroutines	api	coroutine library, yield/resume, wrap, status, yielding across C boundaries
+01_LUAU_CORE_&_COMPILER	Task_Library	api	task.spawn/defer/delay/wait/cancel/synchronize/desynchronize
+01_LUAU_CORE_&_COMPILER	Table_Library_and_Freezing	api	table.create/move/clone/freeze/isfrozen/clear/find, array vs dictionary
+01_LUAU_CORE_&_COMPILER	String_Library_and_Patterns	api	string functions, Lua patterns vs regex, string.pack/unpack, utf8 library
+01_LUAU_CORE_&_COMPILER	String_Interpolation	api	Backtick interpolation syntax, formatting, performance notes
+01_LUAU_CORE_&_COMPILER	Buffer_Library	api	buffer.create/readu8/writef32/readstring, fixed-size mutable bytes, uses
+01_LUAU_CORE_&_COMPILER	Bitwise_Operators	api	bit32 library: band/bor/bxor/lshift/rshift/extract/replace, 32-bit semantics
+01_LUAU_CORE_&_COMPILER	Vector_Type_and_Library	api	Native vector type, vector library, Vector3 relationship, performance
+01_LUAU_CORE_&_COMPILER	Number_Precision_and_Math	concept	Doubles, integer range 2^53, float error, math library, deterministic math
+01_LUAU_CORE_&_COMPILER	Error_Handling_pcall_xpcall	api	pcall/xpcall/error/assert, error objects, tracebacks, retry patterns
+01_LUAU_CORE_&_COMPILER	ModuleScripts_and_require	concept	require caching, cyclic requires, module patterns, require-by-string
+01_LUAU_CORE_&_COMPILER	Generalized_Iteration	concept	for k,v in t without pairs, __iter, iteration order guarantees
+01_LUAU_CORE_&_COMPILER	Luau_C_API_and_Embedding	architecture	lua_State, stack API, userdata, embedding open-source Luau outside Roblox
+02_ENGINE_&_DATAMODEL	DataModel_Hierarchy	architecture	game tree, service containers, parent/child, ancestry, FindFirstChild/WaitForChild
+02_ENGINE_&_DATAMODEL	Instance_Class	api	Instance base class: Name, Parent, Clone, Destroy, GetChildren, IsA, events
+02_ENGINE_&_DATAMODEL	Instance_Lifecycle_and_Destroy	concept	Creation, parenting order, Destroy semantics, locked parent, cleanup
+02_ENGINE_&_DATAMODEL	Services_Overview	concept	GetService, key services list, client vs server availability
+02_ENGINE_&_DATAMODEL	Workspace	api	Workspace properties, Gravity, StreamingEnabled flag, CurrentCamera, Terrain
+02_ENGINE_&_DATAMODEL	Storage_Containers	concept	ReplicatedStorage, ServerStorage, ServerScriptService, StarterPlayer, ReplicatedFirst
+02_ENGINE_&_DATAMODEL	Players_Service	api	Player objects, PlayerAdded/Removing, characters, UserId, leaderstats
+02_ENGINE_&_DATAMODEL	RunService_and_Frame_Events	api	PreRender/PreAnimation/PreSimulation/PostSimulation/Heartbeat, BindToRenderStep
+02_ENGINE_&_DATAMODEL	Task_Scheduler	architecture	Frame pipeline, resumption points, deferred events, job ordering
+02_ENGINE_&_DATAMODEL	Script_RunContext	concept	Script vs LocalScript vs ModuleScript, RunContext Server/Client/Legacy
+02_ENGINE_&_DATAMODEL	Signals_and_Events	api	RBXScriptSignal, Connect/Once/Wait, BindableEvent/Function, deferred signal mode
+02_ENGINE_&_DATAMODEL	Replication_Engine	architecture	What replicates, property sync, server-to-client trees, FilteringEnabled model
+02_ENGINE_&_DATAMODEL	Network_Ownership	concept	Physics ownership, SetNetworkOwner, auto ownership, exploit implications
+02_ENGINE_&_DATAMODEL	Physics_Engine	architecture	Solver, simulation rate, sleeping, adaptive timestepping, determinism limits
+02_ENGINE_&_DATAMODEL	Assemblies_and_Anchoring	concept	Assemblies, root parts, welds, anchoring, AssemblyLinearVelocity
+02_ENGINE_&_DATAMODEL	Constraints_and_Mechanisms	api	Mover constraints (LinearVelocity, AlignPosition...), hinges, springs, ropes
+02_ENGINE_&_DATAMODEL	CFrame_Math	concept	CFrame composition, lookAt, ToObjectSpace, lerp, rotation orders
+02_ENGINE_&_DATAMODEL	Raycasting_and_Spatial_Queries	api	Raycast, Blockcast/Spherecast/Shapecast, GetPartBoundsInBox, RaycastParams/OverlapParams
+02_ENGINE_&_DATAMODEL	Collision_Groups	api	PhysicsService collision groups, CanCollide/CanQuery/CanTouch
+02_ENGINE_&_DATAMODEL	Humanoid_and_Characters	api	Humanoid states, R6 vs R15, HumanoidDescription, character loading
+02_ENGINE_&_DATAMODEL	Animation_System	api	Animator, AnimationTrack, priorities, weights, markers, replication of animations
+02_ENGINE_&_DATAMODEL	Camera_System	api	CurrentCamera, CameraType, custom camera control, viewport projection
+02_ENGINE_&_DATAMODEL	TweenService	api	TweenInfo, easing, tween cleanup, TweenService:GetValue for custom lerp
+02_ENGINE_&_DATAMODEL	CollectionService_and_Tags	api	Tags, GetTagged, InstanceAdded signals, tag-driven systems
+02_ENGINE_&_DATAMODEL	Attributes	api	SetAttribute/GetAttribute, supported types, change signals, replication
+02_ENGINE_&_DATAMODEL	Rendering_Pipeline	architecture	Frame render stages, draw calls, shadows, transparency sorting, quality levels
+02_ENGINE_&_DATAMODEL	Lighting_Technologies	concept	Future/ShadowMap/Voxel, Atmosphere, Sky, post-processing effects
+02_ENGINE_&_DATAMODEL	Materials_and_SurfaceAppearance	concept	Materials, MaterialVariants, MaterialService, SurfaceAppearance PBR
+02_ENGINE_&_DATAMODEL	Meshes_and_Assets	concept	MeshParts, render/collision fidelity, asset import, EditableMesh/EditableImage
+02_ENGINE_&_DATAMODEL	Terrain	api	Voxel terrain, WriteVoxels/ReadVoxels, FillBlock, materials, water
+02_ENGINE_&_DATAMODEL	Sound_and_Audio_API	api	Sound objects, SoundGroups, new Audio API (AudioPlayer, wires), spatial audio
+03_NETWORKING_SECURITY_&_BUFFERS	RemoteEvents	api	FireServer/FireClient/FireAllClients, argument rules, ordering
+03_NETWORKING_SECURITY_&_BUFFERS	RemoteFunctions	api	InvokeServer/InvokeClient, yielding, why InvokeClient is dangerous
+03_NETWORKING_SECURITY_&_BUFFERS	UnreliableRemoteEvent	api	Unordered/droppable remotes, payload size limit, use cases
+03_NETWORKING_SECURITY_&_BUFFERS	Remote_Architecture_Patterns	architecture	Single-remote multiplexing, typed wrappers, request/response, middleware
+03_NETWORKING_SECURITY_&_BUFFERS	Network_Bandwidth_Budget	concept	Send/receive budgets, per-player KB/s, measuring with Network stats
+03_NETWORKING_SECURITY_&_BUFFERS	Bitpacking	code-pattern	Packing bools, enums, quantized floats into bits with bit32/buffer
+03_NETWORKING_SECURITY_&_BUFFERS	Quantization	code-pattern	Reducing float precision: angles, positions relative to origin, normals
+03_NETWORKING_SECURITY_&_BUFFERS	Packet_Compression	concept	Batching, dedup, delta, string interning, when compression is worth it
+03_NETWORKING_SECURITY_&_BUFFERS	Custom_Serialization	code-pattern	Schema-based serializers, type tags, versioning, Instance references
+03_NETWORKING_SECURITY_&_BUFFERS	Buffer_Serialization_Pattern	code-pattern	Writing a cursor-based buffer writer/reader for remotes
+03_NETWORKING_SECURITY_&_BUFFERS	Delta_Compression_and_Snapshots	concept	Snapshot interpolation, baselines, acks, entity replication systems
+03_NETWORKING_SECURITY_&_BUFFERS	Client_Prediction_and_Reconciliation	architecture	Predict locally, server confirms, rollback/replay, input buffers
+03_NETWORKING_SECURITY_&_BUFFERS	Lag_Compensation	concept	Rewinding hitboxes, ping estimation, favor-the-shooter trade-offs
+03_NETWORKING_SECURITY_&_BUFFERS	Server_Authority	architecture	Never trust the client: authority model, client as input device
+03_NETWORKING_SECURITY_&_BUFFERS	Server_Validation	code-pattern	Type/range checks on remote args, typeof guards, NaN/inf, Instance checks
+03_NETWORKING_SECURITY_&_BUFFERS	Rate_Limiting	code-pattern	Token bucket per player per remote, throttling, kick thresholds
+03_NETWORKING_SECURITY_&_BUFFERS	Anti_Cheat_Architecture	architecture	Server-side detection layers, flags vs bans, false positive handling
+03_NETWORKING_SECURITY_&_BUFFERS	Exploit_Taxonomy	concept	Speed, fly, teleport, noclip, remote spam, arg injection, dupes, client tampering
+03_NETWORKING_SECURITY_&_BUFFERS	Movement_Sanity_Checks	code-pattern	Server distance/velocity checks, tolerances, ping slack
+03_NETWORKING_SECURITY_&_BUFFERS	Economy_Exploit_Prevention	code-pattern	Atomic transactions, dupe prevention, purchase validation, trading safety
+03_NETWORKING_SECURITY_&_BUFFERS	Networking_Libraries	framework	ByteNet, Zap, Blink, BridgeNet2, Red, Warp: comparison and choice
+03_NETWORKING_SECURITY_&_BUFFERS	Zap_and_Blink_IDL	framework	IDL-based code generation for typed buffer networking
+03_NETWORKING_SECURITY_&_BUFFERS	HttpService_and_External_APIs	api	RequestAsync, JSON, limits, server-only, proxying, webhooks
+03_NETWORKING_SECURITY_&_BUFFERS	Secrets_Store	api	HttpService:GetSecret, storing API keys safely, never in scripts
+03_NETWORKING_SECURITY_&_BUFFERS	MessagingService	api	Cross-server pub/sub, limits, delivery guarantees, use cases
+03_NETWORKING_SECURITY_&_BUFFERS	Text_Filtering_TextService	api	FilterStringAsync, TextChatService, compliance requirement for user text
+03_NETWORKING_SECURITY_&_BUFFERS	Backdoors_and_Malicious_Models	concept	require(id) backdoors, obfuscated loaders, auditing free models and plugins
+04_UI_UX_&_COMPONENT_DRIVEN	GUI_Fundamentals	concept	ScreenGui, PlayerGui, ZIndex, ResetOnSpawn, IgnoreGuiInset, GuiObjects
+04_UI_UX_&_COMPONENT_DRIVEN	UDim2_and_Positioning	concept	Scale vs offset, AnchorPoint, AbsoluteSize, AutomaticSize
+04_UI_UX_&_COMPONENT_DRIVEN	UI_Layouts_and_Constraints	api	UIListLayout, UIGridLayout, UIFlexItem, UIAspectRatioConstraint, UIScale, UIPadding
+04_UI_UX_&_COMPONENT_DRIVEN	UI_Styling_Objects	api	UICorner, UIStroke, UIGradient, 9-slice, StyleSheets/StyleRules
+04_UI_UX_&_COMPONENT_DRIVEN	CanvasGroup	api	Group transparency/tint, render-to-texture cost, resolution issues
+04_UI_UX_&_COMPONENT_DRIVEN	ViewportFrames	api	3D in UI, WorldModel, camera setup, performance and lighting limits
+04_UI_UX_&_COMPONENT_DRIVEN	BillboardGui_and_SurfaceGui	api	World-space UI, AlwaysOnTop, MaxDistance, interactivity, cost
+04_UI_UX_&_COMPONENT_DRIVEN	Rich_Text_and_Fonts	api	RichText tags, Font objects, TextScaled caveats, TextBounds
+04_UI_UX_&_COMPONENT_DRIVEN	Fusion	framework	State objects, Computed, Observers, scopes (0.3), Spring/Tween animation
+04_UI_UX_&_COMPONENT_DRIVEN	React_Lua	framework	Roblox's React port: components, hooks, ReactRoblox, bindings
+04_UI_UX_&_COMPONENT_DRIVEN	Roact_Legacy	framework	Original Roact, why deprecated, migration to React-Lua
+04_UI_UX_&_COMPONENT_DRIVEN	Vide	framework	Fine-grained reactive UI library, sources/effects, comparison to Fusion
+04_UI_UX_&_COMPONENT_DRIVEN	UI_State_Management	framework	Rodux, Reflex, Charm: global stores, selectors, syncing server state
+04_UI_UX_&_COMPONENT_DRIVEN	UI_Labs_and_Storybooks	framework	UI Labs, Hoarcekat, flipbook: isolated component previews
+04_UI_UX_&_COMPONENT_DRIVEN	Responsive_and_Mobile_UI	concept	Safe areas, GuiInset, touch target sizes, aspect ratios, console
+04_UI_UX_&_COMPONENT_DRIVEN	Custom_HUD_Design	architecture	Health/ammo/minimap HUDs, information hierarchy, update cost
+04_UI_UX_&_COMPONENT_DRIVEN	UI_Animation_and_Springs	code-pattern	Tweens vs springs, hover/press feedback, motion budget
+04_UI_UX_&_COMPONENT_DRIVEN	Input_Handling	api	UserInputService, ContextActionService, new Input Action System, gamepad
+04_UI_UX_&_COMPONENT_DRIVEN	ProximityPrompts	api	ProximityPrompt config, custom styles, hold duration, server events
+04_UI_UX_&_COMPONENT_DRIVEN	Accessibility_and_Localization	concept	LocalizationService, text scaling, color contrast, reduced motion
+05_FRAMEWORKS_TOOLCHAIN_&_DEVOPS	Rojo	framework	File-system sync, project.json, two-way sync, syncback, place builds
+05_FRAMEWORKS_TOOLCHAIN_&_DEVOPS	Wally	framework	Package manager, wally.toml, realms (shared/server), packages folder
+05_FRAMEWORKS_TOOLCHAIN_&_DEVOPS	Pesde	framework	Newer package manager supporting Luau/Lune/Roblox targets
+05_FRAMEWORKS_TOOLCHAIN_&_DEVOPS	Toolchain_Managers	framework	Aftman, Rokit, Foreman: pinning CLI tool versions per project
+05_FRAMEWORKS_TOOLCHAIN_&_DEVOPS	Selene	framework	Luau linter: rules, selene.toml, std roblox, CI usage
+05_FRAMEWORKS_TOOLCHAIN_&_DEVOPS	StyLua	framework	Formatter: stylua.toml, editor integration, CI check mode
+05_FRAMEWORKS_TOOLCHAIN_&_DEVOPS	Luau_LSP	framework	Language server: type definitions, sourcemaps, VS Code setup
+05_FRAMEWORKS_TOOLCHAIN_&_DEVOPS	Lune	framework	Standalone Luau runtime for scripts, place file editing, automation
+05_FRAMEWORKS_TOOLCHAIN_&_DEVOPS	Darklua	framework	Code transformer: require conversion, minify, bundling
+05_FRAMEWORKS_TOOLCHAIN_&_DEVOPS	roblox-ts	framework	TypeScript-to-Luau compiler, @rbxts packages, trade-offs
+05_FRAMEWORKS_TOOLCHAIN_&_DEVOPS	Knit	framework	Services/Controllers framework, archived status, lessons, alternatives
+05_FRAMEWORKS_TOOLCHAIN_&_DEVOPS	Flamework	framework	roblox-ts framework: DI, decorators, networking, components
+05_FRAMEWORKS_TOOLCHAIN_&_DEVOPS	Single_Script_Architecture	architecture	One Script + one LocalScript bootstrapping ordered modules
+05_FRAMEWORKS_TOOLCHAIN_&_DEVOPS	ECS_Architecture	architecture	Entity Component System concepts on Roblox: when it fits
+05_FRAMEWORKS_TOOLCHAIN_&_DEVOPS	Jecs	framework	High-performance ECS library: archetypes, queries, relationships
+05_FRAMEWORKS_TOOLCHAIN_&_DEVOPS	Matter	framework	Earlier ECS library: systems, hot reload, debugger
+05_FRAMEWORKS_TOOLCHAIN_&_DEVOPS	ProfileService	framework	Session-locked DataStore wrapper, legacy status, behaviour
+05_FRAMEWORKS_TOOLCHAIN_&_DEVOPS	ProfileStore	framework	Successor to ProfileService: API, migration, session locking model
+05_FRAMEWORKS_TOOLCHAIN_&_DEVOPS	Promise_Library	framework	evaera Promise: chaining, cancellation, Promise.retry, vs coroutines
+05_FRAMEWORKS_TOOLCHAIN_&_DEVOPS	Signal_Libraries	framework	GoodSignal, LemonSignal: pure-Luau signals vs BindableEvent
+05_FRAMEWORKS_TOOLCHAIN_&_DEVOPS	Cleanup_Libraries	framework	Maid, Janitor, Trove: deterministic cleanup of connections/instances
+05_FRAMEWORKS_TOOLCHAIN_&_DEVOPS	Testing_Frameworks	framework	TestEZ, Jest-Lua, run-in-roblox, unit tests in Lune
+05_FRAMEWORKS_TOOLCHAIN_&_DEVOPS	Open_Cloud	api	REST APIs, API keys, scopes, DataStore/Messaging/Place APIs, OAuth 2.0
+05_FRAMEWORKS_TOOLCHAIN_&_DEVOPS	Open_Cloud_Luau_Execution	api	Running Luau tasks in the cloud against places for tests and tooling
+05_FRAMEWORKS_TOOLCHAIN_&_DEVOPS	GitHub_Actions_CI_CD	architecture	Lint, format, typecheck, test, build and publish pipeline
+05_FRAMEWORKS_TOOLCHAIN_&_DEVOPS	Studio_vs_Filesystem_Workflow	architecture	Team Create, Studio scripting, Git sync trade-offs, Script Sync
+05_FRAMEWORKS_TOOLCHAIN_&_DEVOPS	Studio_Plugins_Development	concept	Plugin API, toolbars, DockWidgets, ChangeHistoryService
+06_GAME_SYSTEMS_&_ALGORITHMS	DataStoreService	api	GetAsync/SetAsync/UpdateAsync, limits, budgets, keys, metadata
+06_GAME_SYSTEMS_&_ALGORITHMS	Session_Locking	code-pattern	Preventing double-load item dupes across servers, lock timeouts
+06_GAME_SYSTEMS_&_ALGORITHMS	Data_Versioning_and_Migration	code-pattern	Schema versions, reconcile defaults, migration functions
+06_GAME_SYSTEMS_&_ALGORITHMS	Data_Loss_Prevention	code-pattern	BindToClose, autosave, retries, backups, never save nil
+06_GAME_SYSTEMS_&_ALGORITHMS	OrderedDataStores_and_Leaderboards	api	Sorted pages, global leaderboards, refresh cadence
+06_GAME_SYSTEMS_&_ALGORITHMS	MemoryStoreService	api	Sorted maps, queues, hash maps, expiry, matchmaking/state use
+06_GAME_SYSTEMS_&_ALGORITHMS	Hitbox_Systems	architecture	Touched vs spatial queries vs raycasts, client vs server detection
+06_GAME_SYSTEMS_&_ALGORITHMS	Combat_Framework_Design	architecture	Ability pipeline, hit validation, combos, stun, hit-stop, feedback
+06_GAME_SYSTEMS_&_ALGORITHMS	Projectile_Systems	code-pattern	Raycast-stepped projectiles, FastCast-style, client visuals server truth
+06_GAME_SYSTEMS_&_ALGORITHMS	Cooldowns_and_Abilities	code-pattern	Server-timed cooldowns, ability data tables, input buffering
+06_GAME_SYSTEMS_&_ALGORITHMS	Status_Effects	code-pattern	Stacking buffs/debuffs, durations, tick effects, replication
+06_GAME_SYSTEMS_&_ALGORITHMS	PathfindingService	api	CreatePath, agent params, waypoints, modifiers, blocked recompute
+06_GAME_SYSTEMS_&_ALGORITHMS	Finite_State_Machines	code-pattern	States/transitions for AI, players, rounds
+06_GAME_SYSTEMS_&_ALGORITHMS	Behavior_Trees	code-pattern	Selectors, sequences, decorators, blackboards for NPC AI
+06_GAME_SYSTEMS_&_ALGORITHMS	Utility_AI	code-pattern	Scored action selection, curves, combining with FSM/BT
+06_GAME_SYSTEMS_&_ALGORITHMS	Steering_and_Crowds	code-pattern	Seek/flee/separation, many NPCs cheaply, server cost
+06_GAME_SYSTEMS_&_ALGORITHMS	Procedural_Generation	concept	Seeds, Random object, chunks, rooms/corridors, determinism
+06_GAME_SYSTEMS_&_ALGORITHMS	Noise_Functions	api	math.noise, fractal octaves, domain warping, terrain heightmaps
+06_GAME_SYSTEMS_&_ALGORITHMS	Wave_Function_Collapse	code-pattern	Tile constraint solving for maps, backtracking
+06_GAME_SYSTEMS_&_ALGORITHMS	Inventory_Systems	architecture	Item data model, stacking, server authority, UI sync
+06_GAME_SYSTEMS_&_ALGORITHMS	Economy_Design	concept	Sources and sinks, inflation, pacing, progression curves
+06_GAME_SYSTEMS_&_ALGORITHMS	Round_and_Match_Systems	architecture	Lobby, intermission, round loop, win conditions
+06_GAME_SYSTEMS_&_ALGORITHMS	TeleportService_and_Matchmaking	api	TeleportAsync, reserved servers, teleport data, party flows
+07_PERFORMANCE_OPTIMIZATION_&_PROFILING	Parallel_Luau	concept	Actors, desync/sync phases, thread safety levels, what parallelizes
+07_PERFORMANCE_OPTIMIZATION_&_PROFILING	Actors_and_SharedTable	api	Actor messaging, SharedTable, BindToMessageParallel, data sharing
+07_PERFORMANCE_OPTIMIZATION_&_PROFILING	MicroProfiler	concept	Ctrl+F6, frame labels, debug.profilebegin, reading scopes, dumps
+07_PERFORMANCE_OPTIMIZATION_&_PROFILING	Script_Profiler	concept	Studio/Dev Console script profiler, flame graphs, sampling
+07_PERFORMANCE_OPTIMIZATION_&_PROFILING	Memory_Categories	concept	Developer Console memory tags, LuaHeap, PlaceMemory, budgets
+07_PERFORMANCE_OPTIMIZATION_&_PROFILING	Memory_Leaks	code-pattern	Leaking connections, tables keyed by players, debugging leaks
+07_PERFORMANCE_OPTIMIZATION_&_PROFILING	StreamingEnabled	concept	Streaming radius, ModelStreamingMode, Persistent, client code patterns
+07_PERFORMANCE_OPTIMIZATION_&_PROFILING	Instancing_and_Draw_Calls	concept	GPU instancing, shared meshes/materials, batching rules
+07_PERFORMANCE_OPTIMIZATION_&_PROFILING	Level_of_Detail	concept	Model LOD, RenderFidelity, impostors, distance culling
+07_PERFORMANCE_OPTIMIZATION_&_PROFILING	Object_Pooling	code-pattern	Reusing parts/effects, CFrame offscreen, BulkMoveTo
+07_PERFORMANCE_OPTIMIZATION_&_PROFILING	Frame_Budgeting	code-pattern	Spreading work across frames, time-sliced loops, throttled updates
+07_PERFORMANCE_OPTIMIZATION_&_PROFILING	Luau_Micro_Optimizations	code-pattern	Locals, table.create, avoiding closures in hot loops, what no longer matters
+07_PERFORMANCE_OPTIMIZATION_&_PROFILING	Physics_Performance	concept	Part counts, collision fidelity, sleeping, anchoring, CanTouch costs
+07_PERFORMANCE_OPTIMIZATION_&_PROFILING	Rendering_and_Mobile_Performance	concept	Low-end device targets, particles, shadows, transparency, texture memory
+07_PERFORMANCE_OPTIMIZATION_&_PROFILING	Network_Performance	concept	Replication cost, property changes, remote frequency, physics traffic
+07_PERFORMANCE_OPTIMIZATION_&_PROFILING	Benchmarking_Methodology	code-pattern	os.clock benchmarks, warmup, variance, Benchmarker plugin
+08_MONETIZATION_ANALYTICS_&_COMPLIANCE	Developer_Products	api	MarketplaceService, PromptProductPurchase, ProcessReceipt contract
+08_MONETIZATION_ANALYTICS_&_COMPLIANCE	ProcessReceipt_Handling	code-pattern	Idempotent grants, purchase history store, NotProcessedYet
+08_MONETIZATION_ANALYTICS_&_COMPLIANCE	Gamepasses	api	UserOwnsGamePassAsync, prompt, caching ownership, gifting
+08_MONETIZATION_ANALYTICS_&_COMPLIANCE	Subscriptions	api	Experience subscriptions, entitlement checks, renewals
+08_MONETIZATION_ANALYTICS_&_COMPLIANCE	Premium_Payouts	concept	Engagement-based payouts, Premium benefits, MembershipType
+08_MONETIZATION_ANALYTICS_&_COMPLIANCE	DevEx	concept	Developer Exchange program, eligibility, Robux to cash
+08_MONETIZATION_ANALYTICS_&_COMPLIANCE	Badges	api	BadgeService AwardBadge, creation cost, design uses
+08_MONETIZATION_ANALYTICS_&_COMPLIANCE	Immersive_and_Rewarded_Ads	concept	Ad units in-experience, rewarded video, eligibility, placement
+08_MONETIZATION_ANALYTICS_&_COMPLIANCE	Price_Optimization	concept	Regional/dynamic pricing tools, price testing ethics
+08_MONETIZATION_ANALYTICS_&_COMPLIANCE	AnalyticsService	api	Custom events, economy events, funnel events, progression events
+08_MONETIZATION_ANALYTICS_&_COMPLIANCE	Creator_Dashboard_Metrics	concept	Retention D1/D7, session length, ARPDAU, conversion, benchmarks
+08_MONETIZATION_ANALYTICS_&_COMPLIANCE	PolicyService_and_Paid_Random_Items	api	GetPolicyInfoForPlayerAsync, loot box rules, odds disclosure
+08_MONETIZATION_ANALYTICS_&_COMPLIANCE	Content_Maturity_and_Guidelines	concept	Maturity labels, questionnaire, community standards
+08_MONETIZATION_ANALYTICS_&_COMPLIANCE	Privacy_GDPR_and_Data_Deletion	concept	Right-to-erasure requests, deleting user data keys, data minimization
+08_MONETIZATION_ANALYTICS_&_COMPLIANCE	UGC_and_Avatar_Marketplace	concept	UGC items, in-experience avatar shops, AvatarEditorService
+09_RESOURCE_HUB_&_COMMUNITY	Essential_Resources	forum-archive	Official docs, Luau site, DevForum, Creator Hub, open-source orgs
+09_RESOURCE_HUB_&_COMMUNITY	Community_Modules_Index	forum-archive	Curated list of widely used community modules, by category
+09_RESOURCE_HUB_&_COMMUNITY	Engine_Quirks_and_Gotchas	forum-archive	Surprising engine behaviors every dev hits eventually
+09_RESOURCE_HUB_&_COMMUNITY	Deprecated_APIs_and_Migrations	forum-archive	wait/spawn/delay, BodyMovers, Roact, Knit, old chat, legacy sound
+09_RESOURCE_HUB_&_COMMUNITY	Historical_Engine_Changes	forum-archive	FilteringEnabled, deferred events, Luau launch, new type solver, Audio API
+09_RESOURCE_HUB_&_COMMUNITY	Luau_RFC_Process	forum-archive	How Luau language changes are proposed and accepted
+09_RESOURCE_HUB_&_COMMUNITY	Notable_Luau_RFCs	forum-archive	Key accepted RFCs: generalized iteration, interpolation, buffers, type functions
+09_RESOURCE_HUB_&_COMMUNITY	Digest_DataStore_Best_Practices	forum-archive	Synthesized community consensus on safe player data
+09_RESOURCE_HUB_&_COMMUNITY	Digest_Network_Optimization	forum-archive	Synthesized community consensus on remotes and bandwidth
+09_RESOURCE_HUB_&_COMMUNITY	Digest_Combat_and_Hitboxes	forum-archive	Synthesized community consensus on responsive, fair combat
+09_RESOURCE_HUB_&_COMMUNITY	Roblox_Lua_Style_Guide	forum-archive	Naming, file layout, idioms from the official style guide
+09_RESOURCE_HUB_&_COMMUNITY	Open_Source_Projects_to_Study	forum-archive	Open-source games/libraries worth reading for architecture
+09_RESOURCE_HUB_&_COMMUNITY	Release_Notes_and_Beta_Tracking	forum-archive	Following release notes, Studio betas, FFlags, staying current
